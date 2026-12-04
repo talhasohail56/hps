@@ -71,6 +71,22 @@ export default function PlansPage() {
         aria-label="Plan options"
       >
         <div className="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+          {/* Holiday Special banner — rendered without the fade-in wrapper so
+              the offer terms are visible even before scripts run. */}
+          <div className="mx-auto mb-12 max-w-3xl rounded-2xl border border-hydra-200 bg-gradient-to-br from-hydra-50/80 to-white p-6 text-center sm:p-8">
+            <p className="mb-3 text-sm font-semibold uppercase tracking-wider text-hydra-600">
+              Happy Holidays
+            </p>
+            <h2 className="text-2xl font-bold text-navy md:text-3xl">
+              Holiday Special: Get Months 2 and 3 Free
+            </h2>
+            <p className="mt-3 text-base leading-relaxed text-slate sm:text-lg">
+              New customers only. Sign up by January 1, 2027. Applies to all
+              plans. Pay for month 1 with your card on file; months 2 and 3 are
+              free. No minimum commitment. Cannot be combined with other offers.
+            </p>
+          </div>
+
           <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 xl:grid-cols-4 xl:gap-6">
             {plans.map((plan, index) => (
               <PlanCard key={plan.id} plan={plan} index={index} />
