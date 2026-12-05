@@ -663,9 +663,11 @@ export default async function CityPage({
             Ready for Crystal-Clear Water in {area.name}?
           </h2>
           <p className="mx-auto mt-4 max-w-xl text-base leading-relaxed text-slate-light">
-            Get a free, no-obligation quote today. New customers on any plan
-            get a free winterization check-up plus a free filter clean when
-            they sign up by December 31, 2026. No contracts, no hidden fees.
+            Get a free, no-obligation quote today. Holiday Special: new
+            customers get months 2 and 3 free when they sign up by January 1,
+            2027. Applies to all plans. Pay for month 1 with your card on
+            file; months 2 and 3 are free. No minimum commitment. Cannot be
+            combined with other offers. No contracts, no hidden fees.
           </p>
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link

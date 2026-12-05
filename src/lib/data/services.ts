@@ -84,7 +84,7 @@ const residentialPoolMaintenance: Service = {
     "At Hydra Pool Services, we know your home swimming pool is more than just water. It is your private escape, your backyard centerpiece, and a place for family and friends to come together. But owning a pool should feel like joy, not a chore. Our Residential Pool Maintenance service is designed to give you complete peace of mind, crystal-clear water, and professional pool care every single week.\n\nNo matter what it is that you need taken care of, whether it's pool cleaning, pool repairs, or a customized maintenance plan, our friendly and experienced technicians are here to take the stress out of swimming pool care.",
   metaTitle: "Residential Pool Maintenance | Hydra Pool Services",
   metaDescription:
-    "Professional weekly residential pool maintenance in North DFW. Brushing, vacuuming, chemical balancing, and equipment inspections. Free winterization check-up + filter clean on sign-up.",
+    "Professional weekly residential pool maintenance in North DFW. Brushing, vacuuming, chemical balancing, and equipment inspections. Holiday Special: months 2 & 3 free for new customers.",
   sections: [
     {
       heading: "Why Choose Hydra for Residential Pool Maintenance",
@@ -467,7 +467,7 @@ const poolRepairServices: Service = {
 export const WINTERIZATION_PRICE = 95;
 
 const NEW_CUSTOMER_OFFER =
-  "New customers on any plan get a free winterization check-up plus a free filter clean when they sign up by December 31, 2026.";
+  "Holiday Special: new customers get months 2 and 3 free when they sign up by January 1, 2027. Applies to all plans. Pay for month 1 with your card on file; months 2 and 3 are free. No minimum commitment. Cannot be combined with other offers.";
 
 const poolWinterization: Service = {
   id: "pool-winterization",
@@ -500,7 +500,7 @@ const poolWinterization: Service = {
     "Hydra Pool Services offers pool winterization for pool owners in Frisco and across North DFW, to help get your pool ready for the colder months.\n\nWe serve Frisco, Plano, McKinney, Allen, Murphy, Prosper, Parker, and The Colony, TX.",
   metaTitle: `Pool Winterization Frisco TX — $${WINTERIZATION_PRICE} + tax | Hydra`,
   metaDescription:
-    `Pool winterization in Frisco, Plano & North DFW for $${WINTERIZATION_PRICE} + tax. New customers: free winterization check-up + filter clean on sign-up. Call (214) 233-6803.`,
+    `Pool winterization in Frisco, Plano & North DFW for $${WINTERIZATION_PRICE} + tax. Holiday Special: months 2 & 3 free for new customers. Call (214) 233-6803.`,
   sections: [
     {
       heading: "Pool Winterization Pricing",
@@ -534,7 +534,7 @@ const poolWinterization: Service = {
     },
   ],
   ctaHeading: "New-Customer Offer",
-  ctaBody: `New customers get a free winterization check-up and filter clean when they sign up by December 31, 2026. Full pool winterization is $${WINTERIZATION_PRICE} + tax.`,
+  ctaBody: `Holiday Special: new customers get months 2 and 3 free when they sign up by January 1, 2027. Applies to all plans. Pay for month 1 with your card on file; months 2 and 3 are free. No minimum commitment. Cannot be combined with other offers. Full pool winterization is $${WINTERIZATION_PRICE} + tax.`,
   ctaClosing:
     "To book pool winterization, call (214) 233-6803 or send us a message. Serving Frisco, Plano, McKinney, Allen, Murphy, Prosper, Parker, and The Colony, TX.",
   ctaButtonLabel: "Book Winterization",
