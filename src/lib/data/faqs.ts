@@ -76,6 +76,6 @@ export const faqs: FAQ[] = [
     id: "9",
     question: "Do you have a new-customer offer?",
     answer:
-      "Yes. New customers on any plan get a free winterization check-up plus a free filter clean when they sign up by December 31, 2026. There are no hidden fees. No contracts, cancel anytime before your next billing date.",
+      "Yes. Holiday Special: new customers get months 2 and 3 free when they sign up by January 1, 2027. Applies to all plans. Pay for month 1 with your card on file; months 2 and 3 are free. No minimum commitment. Cannot be combined with other offers. There are no hidden fees. No contracts, cancel anytime before your next billing date.",
   },
 ];
