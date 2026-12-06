@@ -7,7 +7,7 @@ export const siteConfig = {
   hours: "All week service",
   socials: {
     facebook: "https://www.facebook.com/profile.php?id=61574021864851",
-    instagram: "https://www.instagram.com/hydrapoolservices123/",
+    instagram: "https://www.instagram.com/hydrapoolservices/",
     google: "https://g.page/hydrapoolservices",
     nextdoor: "https://nextdoor.com/pages/hydra-pool-services-llc-frisco-tx-1/",
   },
