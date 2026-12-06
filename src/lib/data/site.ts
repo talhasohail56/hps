@@ -6,10 +6,10 @@ export const siteConfig = {
   address: "Frisco, TX 75034",
   hours: "All week service",
   socials: {
-    facebook: "https://facebook.com/hydrapoolservices",
-    instagram: "https://instagram.com/hydrapoolservices",
+    facebook: "https://www.facebook.com/profile.php?id=61574021864851",
+    instagram: "https://www.instagram.com/hydrapoolservices123/",
     google: "https://g.page/hydrapoolservices",
-    nextdoor: "https://nextdoor.com/hydrapoolservices",
+    nextdoor: "https://nextdoor.com/pages/hydra-pool-services-llc-frisco-tx-1/",
   },
   url: "https://www.hydrapoolservices.com",
   /*
