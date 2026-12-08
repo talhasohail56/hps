@@ -155,6 +155,58 @@
 .animate-ripple { animation: ripple 8s ease-in-out infinite; }
 
 /* ------------------------------------------------------------------ */
+/*  Holiday Special — string lights and ornaments (FestiveLights.tsx)  */
+/* ------------------------------------------------------------------ */
+
+@keyframes festive-twinkle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+
+@keyframes festive-sway {
+  0% { transform: rotate(-6deg); }
+  100% { transform: rotate(6deg); }
+}
+
+.festive-light {
+  position: absolute;
+  width: 5px;
+  height: 5px;
+  border-radius: 9999px;
+  transform: translate(-50%, -50%);
+  animation: festive-twinkle 2.6s ease-in-out infinite;
+}
+
+.festive-light-warm {
+  background: #fff4cc;
+  box-shadow: 0 0 0 1px rgb(234 196 110 / 0.55), 0 0 6px 1px rgb(255 210 110 / 0.7);
+}
+
+.festive-light-blue {
+  background: var(--color-hydra-300);
+  box-shadow: 0 0 6px 1px rgb(39 182 230 / 0.55);
+}
+
+.festive-light-white {
+  background: #ffffff;
+  box-shadow: 0 0 6px 1px rgb(255 255 255 / 0.85);
+}
+
+.festive-ornament {
+  position: absolute;
+  top: 0;
+  transform-origin: 50% 0;
+  animation: festive-sway 3.2s ease-in-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .festive-light,
+  .festive-ornament {
+    animation: none !important;
+  }
+}
+
+/* ------------------------------------------------------------------ */
 /*  Prose — blog content typography                                    */
 /* ------------------------------------------------------------------ */
 

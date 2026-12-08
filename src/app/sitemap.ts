@@ -41,6 +41,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     { url: `${baseUrl}/about`, lastModified: siteDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/contact`, lastModified: siteDate, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/plans`, lastModified: siteDate, changeFrequency: "monthly", priority: 0.8 },
+    { url: `${baseUrl}/holiday-special`, lastModified: siteDate, changeFrequency: "monthly", priority: 0.8 },
     { url: `${baseUrl}/areas`, lastModified: siteDate, changeFrequency: "monthly", priority: 0.7 },
     { url: `${baseUrl}/blogs`, lastModified: latestPostDate, changeFrequency: "weekly", priority: 0.7 },
     // /payments is intentionally noindex (see src/app/payments/layout.tsx) —
