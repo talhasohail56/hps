@@ -11,6 +11,9 @@ import { NoiseOverlay } from "@/components/graphics/NoiseOverlay";
 import { GridOverlay } from "@/components/graphics/GridOverlay";
 import { RippleLines } from "@/components/graphics/RippleLines";
 import { GradientOrb } from "@/components/graphics/GradientOrb";
+import { FestiveLights } from "@/components/FestiveLights";
+
+const MotionLink = motion.create(Link);
 
 /* ------------------------------------------------------------------ */
 /*  Animation variants                                                 */
@@ -118,24 +121,34 @@ export function Hero() {
               your pool stays swim-ready every day.
             </motion.p>
 
-            {/* New-customer offer — opens chatbot on click */}
-            <motion.button
+            {/* Holiday Special offer — links to the offer page */}
+            <MotionLink
               variants={fadeUp}
-              onClick={() => window.dispatchEvent(new CustomEvent("open-chat"))}
-              className="mt-8 inline-flex items-center gap-3 rounded-xl border border-hydra-200 bg-hydra-50/60 px-5 py-3 text-left transition-all duration-200 hover:border-hydra-300 hover:shadow-md cursor-pointer"
+              href="/holiday-special"
+              aria-label="Holiday Special: 2 months free — see offer details"
+              className="relative mt-8 inline-flex items-center gap-3 rounded-xl border border-hydra-200 bg-hydra-50/60 px-5 py-3 text-left transition-all duration-200 hover:border-hydra-300 hover:shadow-md cursor-pointer focus-visible:ring-2 focus-visible:ring-hydra-500 focus-visible:ring-offset-2"
             >
+              <FestiveLights
+                variant="onLight"
+                perEdge={9}
+                ornaments={[
+                  { left: "6px", drop: 9 },
+                  { left: "62%", drop: 3 },
+                  { right: "6px", drop: 13 },
+                ]}
+              />
               <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-hydra-500 text-xs font-bold text-white">
                 <Gift className="h-4 w-4" aria-hidden="true" />
               </span>
               <div>
                 <p className="text-sm font-semibold text-navy">
-                  Months 2 &amp; 3 FREE
+                  2 Months FREE
                 </p>
                 <p className="text-xs text-slate-light">
                   Holiday Special · sign up by Jan 1
                 </p>
               </div>
-            </motion.button>
+            </MotionLink>
 
             {/* CTAs */}
             <motion.div variants={fadeUp} className="mt-5 flex flex-wrap gap-4">
