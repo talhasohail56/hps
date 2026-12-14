@@ -125,7 +125,7 @@ export function Hero() {
             <MotionLink
               variants={fadeUp}
               href="/holiday-special"
-              aria-label="Holiday Special: 2 months free — see offer details"
+              aria-label="Holiday Special: pay 1 month, get months 2 and 3 free — see offer details"
               className="relative mt-8 inline-flex items-center gap-3 rounded-xl border border-hydra-200 bg-hydra-50/60 px-5 py-3 text-left transition-all duration-200 hover:border-hydra-300 hover:shadow-md cursor-pointer focus-visible:ring-2 focus-visible:ring-hydra-500 focus-visible:ring-offset-2"
             >
               <FestiveLights
@@ -142,7 +142,7 @@ export function Hero() {
               </span>
               <div>
                 <p className="text-sm font-semibold text-navy">
-                  2 Months FREE
+                  Pay 1 Month, Get 2 &amp; 3 FREE
                 </p>
                 <p className="text-xs text-slate-light">
                   Holiday Special · sign up by Jan 1

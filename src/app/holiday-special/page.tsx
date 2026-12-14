@@ -8,7 +8,7 @@ import { GradientOrb } from "@/components/graphics/GradientOrb";
 import { ClaimOfferButton } from "@/components/ClaimOfferButton";
 import { HolidayClaimForm } from "@/components/HolidayClaimForm";
 
-const META_TITLE = "Holiday Special: 2 Winter Months Free | Hydra Pool Services";
+const META_TITLE = "Holiday Special: Pay 1 Month, Get Months 2 & 3 Free | Hydra Pool Services";
 const META_DESCRIPTION =
   "New customers: sign up before January 1, 2027, pay for month 1 and get months 2 and 3 of pool service free. Frisco & North DFW. Call (214) 233-6803.";
 
@@ -50,13 +50,14 @@ export default function HolidaySpecialPage() {
             </p>
 
             <h1 className="mt-3 text-balance text-4xl font-extrabold leading-tight tracking-tight text-navy sm:text-5xl">
-              Get 2 Winter Months On Us
+              Pay for 1 Month, Get Months 2 &amp; 3 Free
             </h1>
 
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate sm:text-lg">
               Thinking about pausing your pool service during the cold? Or
               thinking of canceling and starting back up in March? Let us help
-              you. Take the two winter months on us free of charge!
+              you. Pay for your first month and get months 2 and 3 free of
+              charge!
             </p>
 
             <div className="mt-8 flex flex-wrap justify-center gap-4">
