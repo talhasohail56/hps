@@ -16,7 +16,7 @@ import { trackLead } from "@/lib/analytics";
 /** id of the first field — the "Claim This Offer" button focuses it. */
 export const CLAIM_FIRST_FIELD_ID = "claim-name";
 
-const OFFER = "Holiday Special – Jan & Feb free";
+const OFFER = "Holiday Special – months 2 & 3 free";
 const SOURCE_PAGE = "/holiday-special";
 
 /* Nothing may leave the button on "Sending..." indefinitely. */

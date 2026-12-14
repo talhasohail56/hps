@@ -10,7 +10,7 @@ import { HolidayClaimForm } from "@/components/HolidayClaimForm";
 
 const META_TITLE = "Holiday Special: 2 Winter Months Free | Hydra Pool Services";
 const META_DESCRIPTION =
-  "New customers: sign up before January 1, 2027 and get January and February pool service free. Frisco & North DFW. Call (214) 233-6803.";
+  "New customers: sign up before January 1, 2027, pay for month 1 and get months 2 and 3 of pool service free. Frisco & North DFW. Call (214) 233-6803.";
 
 export const metadata: Metadata = {
   title: { absolute: META_TITLE },
@@ -72,11 +72,10 @@ export default function HolidaySpecialPage() {
             </div>
 
             <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate">
-              New customers only. Sign up before January 1, 2027 and get
-              January and February 2027 free of charge. Covers your regular
-              pool service plan only; repairs, parts and add-ons are billed as
-              usual. Card on file required. Cannot be combined with other
-              offers.
+              New customers only. Sign up before January 1, 2027. Pay for
+              month 1 with your card on file; months 2 and 3 are free. Covers
+              your regular pool service plan only; repairs, parts and add-ons
+              are billed as usual. Cannot be combined with other offers.
             </p>
           </div>
         </div>
