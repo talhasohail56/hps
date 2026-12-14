@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     description:
       `Weekly cleaning from $${WEEKLY_FROM}/mo, all chemicals included. Plus repairs, filter service, winterization, and salt cell maintenance. Serving Frisco, Plano, McKinney, Allen & North DFW.`,
     url: `${siteConfig.url}/services`,
-    images: [{ url: siteConfig.ogImage, width: 1290, height: 720, alt: siteConfig.ogImageAlt }],
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: siteConfig.ogImageAlt }],
   },
 };
 

@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     description: META_DESCRIPTION,
     url: `${siteConfig.url}/holiday-special`,
     type: "website",
-    images: [{ url: siteConfig.ogImage, width: 1290, height: 720, alt: siteConfig.ogImageAlt }],
+    images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: siteConfig.ogImageAlt }],
   },
 };
 
