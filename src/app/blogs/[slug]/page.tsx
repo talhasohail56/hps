@@ -59,8 +59,8 @@ export async function generateMetadata({
         : [
             {
               url: siteConfig.ogImage,
-              width: 1290,
-              height: 720,
+              width: 1200,
+              height: 630,
               alt: siteConfig.ogImageAlt,
             },
           ],
