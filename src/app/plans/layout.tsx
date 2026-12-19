@@ -19,14 +19,14 @@ export const metadata: Metadata = {
       "biweekly"
     )}, Weekly $${planEntryPrice(
       "weekly"
-    )}, Premium Care $${PREMIUM_CARE_FLAT_PRICE}. All chemicals included, no contracts. Holiday Special: months 2 & 3 free for new customers. Call (214) 233-6803.`,
+    )}, Premium Care $${PREMIUM_CARE_FLAT_PRICE}. All chemicals included, no contracts. Free first 2 weeks for new customers. Call (214) 233-6803.`,
   alternates: {
     canonical: `${siteConfig.url}/plans`,
   },
   openGraph: {
     title: "Pool Service Plans & Pricing | Hydra Pool Services",
     description:
-      "Affordable pool service plans in Frisco, TX. All chemicals included. Holiday Special: months 2 & 3 free for new customers.",
+      "Affordable pool service plans in Frisco, TX. All chemicals included. Free first 2 weeks for new customers.",
     url: `${siteConfig.url}/plans`,
     images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: siteConfig.ogImageAlt }],
   },
