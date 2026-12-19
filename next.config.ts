@@ -137,6 +137,12 @@ const nextConfig: NextConfig = {
         destination: "/services/pool-winterization",
         statusCode: 301 as const,
       },
+      // Retired seasonal offer page.
+      {
+        source: "/holiday-special",
+        destination: "/plans",
+        statusCode: 301 as const,
+      },
     ];
   },
 };
