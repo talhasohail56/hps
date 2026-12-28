@@ -18,13 +18,13 @@ export const faqs: FAQ[] = [
     id: "1",
     question: "What is included in weekly service?",
     answer:
-      "Every weekly visit includes surface skimming, floor vacuuming, wall and tile brushing, basket and skimmer cleaning, full chemical testing and balancing, equipment inspection, and a digital visit report with photos. All chemicals are included — you never have to buy or add anything yourself.",
+      "Every weekly visit includes surface skimming, floor vacuuming, wall and tile brushing, basket and skimmer cleaning, full chemical testing and balancing, equipment inspection, and a digital visit report with photos. Basic chemicals are included — you never have to buy or add them yourself.",
   },
   {
     id: "2",
     question: "Do you provide chemicals?",
     answer:
-      "Yes. All chemicals needed to keep your pool balanced are included in every service plan. We bring professional-grade chlorine, acid, alkalinity adjusters, and stabilizers. You never need to purchase or store pool chemicals.",
+      "Yes. The basic chemicals needed to keep your pool balanced are included in every service plan. We bring professional-grade chlorine, acid, alkalinity adjusters, and stabilizers. You never need to purchase or store them yourself.",
   },
   {
     id: "3",
@@ -58,13 +58,13 @@ export const faqs: FAQ[] = [
         "biweekly"
       )} per month, weekly service at $${planEntryPrice(
         "weekly"
-      )} per month, and our Premium Care plan with equipment support and priority scheduling is $${PREMIUM_CARE_FLAT_PRICE} per month. All chemicals are included in every plan — you never pay extra for chlorine, acid, or balancers.`,
+      )} per month, and our Premium Care plan with equipment support and priority scheduling is $${PREMIUM_CARE_FLAT_PRICE} per month. Basic chemicals are included in every plan — you never pay extra for chlorine, acid, or balancers.`,
     displayAnswer:
       `Pool service in the Frisco and North DFW area starts at $${ENTRY_PRICE} per month plus tax for Chemical Only service. Bi-weekly cleaning starts at $${planEntryPrice(
         "biweekly"
       )} per month plus tax, weekly service at $${planEntryPrice(
         "weekly"
-      )} per month plus tax, and our Premium Care plan with equipment support and priority scheduling is $${PREMIUM_CARE_FLAT_PRICE} per month plus tax. All chemicals are included in every plan — you never pay extra for chlorine, acid, or balancers.`,
+      )} per month plus tax, and our Premium Care plan with equipment support and priority scheduling is $${PREMIUM_CARE_FLAT_PRICE} per month plus tax. Basic chemicals are included in every plan — you never pay extra for chlorine, acid, or balancers.`,
   },
   {
     id: "8",

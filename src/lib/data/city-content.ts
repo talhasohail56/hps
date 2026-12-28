@@ -60,15 +60,15 @@ export const cityContent: Record<string, CityContent> = {
     )}/mo`,
     metaDescription: `Weekly pool cleaning in Frisco from $${planEntryPrice(
       "weekly"
-    )}/mo, or Chemical Only from $${ENTRY_PRICE}/mo. All chemicals included, no contract. Serving Starwood, Phillips Creek, Richwoods, and all Frisco. Free first 2 weeks for new customers.`,
+    )}/mo, or Chemical Only from $${ENTRY_PRICE}/mo. Basic chemicals included, no contract. Serving Starwood, Phillips Creek, Richwoods, and all Frisco. Free first 2 weeks for new customers.`,
     headline: "Pool Service in Frisco, TX",
     intro:
       "Frisco is our home base. As a locally owned pool service company headquartered right here in Frisco, we understand the unique needs of North Texas pools — from the intense summer heat that drives up chlorine demand to the occasional hailstorms that leave debris in your water. Our certified technicians serve neighborhoods across Frisco with weekly pool cleaning, water chemistry management, and equipment inspections that keep your pool swim-ready year-round.",
     whyChoose:
-      "Frisco homeowners choose Hydra because we are local, reliable, and transparent. We show up on time every week, include all chemicals in our pricing, and send you a digital report with photos after every visit. No long-term contracts, no hidden fees — just crystal-clear water and peace of mind.",
+      "Frisco homeowners choose Hydra because we are local, reliable, and transparent. We show up on time every week, include basic chemicals in our pricing, and send you a digital report with photos after every visit. No long-term contracts, no hidden fees — just crystal-clear water and peace of mind.",
     whyChooseBullets: [
       "Headquartered in Frisco — fastest response times in the area",
-      "All chemicals included in every service plan",
+      "Basic chemicals included in every service plan",
       "Digital visit reports with photos after each service",
       "No contracts, cancel anytime before your next billing date",
       "Free first 2 weeks for new customers",
@@ -92,7 +92,7 @@ export const cityContent: Record<string, CityContent> = {
       "Then there's pollen season. From March through May, Frisco's mature oak and pecan trees blanket every outdoor surface with yellow-green pollen. Your skimmer can't keep up, your filter clogs faster, and the organic load from decomposing pollen drives up chlorine demand at exactly the time when UV loss is also increasing. Weekly service during pollen season means aggressive skimming, more frequent filter cleaning, and chemistry adjustments that account for the elevated demand.",
     ],
     visitIncludes: [
-      "Every weekly visit follows the same comprehensive routine — no shortcuts, no skipped steps, regardless of whether anyone swam that week. We start by testing the water chemistry: free chlorine, pH, alkalinity, and cyanuric acid. We don't estimate — we measure, calculate the exact dose needed, and add it on the spot. All chemicals are included in your monthly rate, so you never buy a jug of chlorine or a bottle of acid.",
+      "Every weekly visit follows the same comprehensive routine — no shortcuts, no skipped steps, regardless of whether anyone swam that week. We start by testing the water chemistry: free chlorine, pH, alkalinity, and cyanuric acid. We don't estimate — we measure, calculate the exact dose needed, and add it on the spot. Basic chemicals are included in your monthly rate, so you never buy a jug of chlorine or a bottle of acid.",
       "We then clean every surface. That means a full skim of the water surface to remove leaves, insects, and pollen. Brushing the walls, steps, floor, and the spots most services skip — behind ladders, around the main drain, under the skimmer lip. Those low-circulation areas are exactly where algae establishes first, and weekly brushing prevents it before it starts. We vacuum any settled debris so the pool floor is clean.",
       "Every visit includes emptying the skimmer basket and pump strainer basket, and checking filter pressure against the baseline we track for your specific filter. When pressure indicates the filter needs cleaning, we handle it — cartridge rinse, backwash, or whatever your filter type requires.",
       "We also inspect your equipment at every visit. We listen to the pump for bearing noise, check for moisture at the shaft seal, verify the pump is priming correctly, and note any changes from the previous week. We check the heater, salt cell output, and automation system. Problems caught at week one cost $100 to fix. The same problems discovered at month six cost $1,500. This weekly inspection is the difference between maintenance and emergency repair.",
@@ -122,7 +122,7 @@ export const cityContent: Record<string, CityContent> = {
     ],
     switchReasons: [
       "Most of our Frisco customers came from another pool service. The reasons they switched follow a pattern. The most common complaint is communication — or the lack of it. Their previous service showed up (sometimes), did something (presumably), and left no evidence of what was done or what condition the pool was in. We send a timestamped digital report with photos after every single visit. You see exactly what happened, what was found, and what your pool looks like — every week, without asking.",
-      "The second reason is hidden costs. Some pool services advertise a low monthly rate, then charge separately for every chemical addition — shock, acid, stabilizer, algaecide. By the end of the month, the bill is 40–60% higher than the quoted price. We include all chemicals in every plan. The price on your invoice is the price you agreed to. No surprise line items, no seasonal surcharges, no chemical upcharges.",
+      "The second reason is hidden costs. Some pool services advertise a low monthly rate, then charge separately for every chemical addition — shock, acid, stabilizer. By the end of the month, the bill is 40–60% higher than the quoted price. We include basic chemicals in every plan. Specialty treatments, such as algaecides or phosphate removers, are quoted before we use them. We don't add seasonal surcharges.",
       "The third reason is depth of service. Their previous company cleaned — they skimmed, they vacuumed, they added chlorine. But they didn't maintain. They didn't track filter pressure over weeks to spot a declining cartridge. They didn't notice the pump bearings getting louder. They didn't catch the slow leak at the equipment pad fitting. We inspect equipment, monitor trends, and flag issues before they become emergencies. That's the difference between a cleaning service and a maintenance service.",
       "The fourth reason is repair capability. When something broke, their previous service said 'call a repair company.' We handle repairs in-house. The same technician who knows your pool's equipment, its history, and its quirks is the one who diagnoses and fixes the problem. No explaining your setup to a stranger. No waiting for a separate company to schedule a visit. One team, one relationship, complete service.",
     ],
@@ -130,14 +130,14 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "How much does weekly pool service cost in Frisco?",
         answer:
-          "Weekly service starts at $179/mo, bi-weekly from $139/mo, and Premium Care is $299/mo. All chemicals are included in every plan — no separate charges.",
+          "Weekly service starts at $179/mo, bi-weekly from $139/mo, and Premium Care is $299/mo. Basic chemicals are included in every plan.",
         displayAnswer:
-          "Weekly service starts at $179/mo + tax, bi-weekly from $139/mo + tax, and Premium Care is $299/mo + tax. All chemicals are included in every plan — no separate charges.",
+          "Weekly service starts at $179/mo + tax, bi-weekly from $139/mo + tax, and Premium Care is $299/mo + tax. Basic chemicals are included in every plan.",
       },
       {
         question: "Do you include chemicals?",
         answer:
-          "Yes. Every plan includes all chemicals — chlorine, acid, stabilizer, salt, everything. We never charge separately for chemicals.",
+          "Yes. Every plan covers chlorine, acid, stabilizer, and salt. Basic chemicals are included in your monthly rate. Specialty treatments, such as algaecides or phosphate removers, are quoted before we use them.",
       },
       {
         question: "How quickly can you start?",
@@ -167,7 +167,7 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "What makes you different from other pool services?",
         answer:
-          "Communication (photo reports every visit), transparency (all chemicals included), and expertise (we maintain and repair, not just clean).",
+          "Communication (photo reports every visit), transparency (basic chemicals included), and expertise (we maintain and repair, not just clean).",
       },
     ],
     testimonials: [
@@ -185,7 +185,7 @@ export const cityContent: Record<string, CityContent> = {
     metaTitle:
       "Pool Cleaning Service in Plano, TX | Weekly from $179/mo | Hydra Pool Services",
     metaDescription:
-      "Plano pool service — weekly cleaning, chemical balancing, and equipment maintenance. All chemicals included. Free first 2 weeks for new customers. Serving Willow Bend, Deerfield, Kings Ridge & all Plano neighborhoods. Call 214-233-6803.",
+      "Plano pool service — weekly cleaning, chemical balancing, and equipment maintenance. Basic chemicals included. Free first 2 weeks for new customers. Serving Willow Bend, Deerfield, Kings Ridge & all Plano neighborhoods. Call 214-233-6803.",
     headline: "Pool Service in Plano, TX",
     intro:
       "Plano homeowners deserve a pool that is always ready for a swim. Hydra Pool Services provides professional weekly pool cleaning and maintenance across West Plano, the Legacy corridor, and surrounding communities. With hot Texas summers pushing pool chemistry to its limits, our technicians ensure your water stays balanced, your equipment runs efficiently, and your pool surfaces stay clean week after week.",
@@ -196,7 +196,7 @@ export const cityContent: Record<string, CityContent> = {
       "Weekly chemical testing and professional-grade balancing",
       "Equipment inspections every visit to catch issues early",
       "Flexible plans — bi-weekly, weekly, or Premium Care",
-      "No surprise fees — chemicals included in every plan",
+      "Basic chemicals included in every plan",
     ],
     neighborhoods: [
       "Willow Bend",
@@ -215,7 +215,7 @@ export const cityContent: Record<string, CityContent> = {
       "Energy costs are a real factor for Plano pool owners. A single-speed pump running 10–12 hours per day during summer adds $80–120 per month to your Oncor electricity bill. We help homeowners plan transitions to variable speed pumps that cut electricity consumption by 70–80%, and we can advise on available Oncor rebates that offset the upgrade cost.",
     ],
     visitIncludes: [
-      "Every weekly visit starts with water chemistry testing — free chlorine, pH, alkalinity, and cyanuric acid measured and adjusted on the spot. All chemicals are included in your monthly rate. We don't quote a low price and then charge extra for shock, acid, or stabilizer. The number on your invoice is the number you agreed to.",
+      "Every weekly visit starts with water chemistry testing — free chlorine, pH, alkalinity, and cyanuric acid measured and adjusted on the spot. Basic chemicals are included in your monthly rate. We don't quote a low price and then charge extra for shock, acid, or stabilizer.",
       "We clean every surface of the pool. Full skim of the surface to catch leaves, insects, and pollen. Brushing the walls, steps, and floor — including behind ladders, under the skimmer lip, and around fittings where algae establishes first. Vacuuming any settled debris so the floor is spotless.",
       "Filter pressure is checked and logged every visit against your pool's specific baseline. When pressure rises to the cleaning threshold, we handle it — cartridge rinse, backwash, or DE recharge depending on your filter type. We also empty the skimmer basket and pump strainer basket every visit without exception.",
       "Equipment inspection is part of every service call. We listen to the pump for bearing wear, check the shaft seal for moisture, verify priming, inspect the salt cell for scale buildup, and note any changes from the previous week. After every visit, you receive a digital report with photos showing what was done and what condition the pool is in.",
@@ -244,21 +244,21 @@ export const cityContent: Record<string, CityContent> = {
     ],
     switchReasons: [
       "The most common reason Plano homeowners switch to us is inconsistency. Their previous service showed up some weeks and didn't others — with no communication either way. We show up on the same day every week, and after every visit you receive a timestamped photo report. You never wonder whether we came or what we did.",
-      "The second reason is hidden chemical charges. Plano has no shortage of pool services quoting $99 or $110 per month for weekly service — then adding $30–50 in chemical surcharges every month. We include all chemicals in every plan. No surprise line items.",
+      "The second reason is hidden chemical charges. Plano has no shortage of pool services quoting $99 or $110 per month for weekly service — then adding $30–50 in chemical surcharges every month. We include basic chemicals in every plan. Specialty treatments, such as algaecides or phosphate removers, are quoted before we use them.",
       "The third reason is capability. Their previous service could clean but couldn't diagnose why the pump was making noise, why the salt cell kept showing an error, or why the water wouldn't hold chlorine despite regular additions. We troubleshoot and repair — not just clean.",
     ],
     faqs: [
       {
         question: "How much does pool service cost in Plano?",
         answer:
-          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. All chemicals included.",
+          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. Basic chemicals included.",
         displayAnswer:
-          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. All chemicals included.",
+          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. Basic chemicals included.",
       },
       {
         question: "Do you include chemicals?",
         answer:
-          "Yes, all chemicals in every plan. No separate charges.",
+          "Yes, basic chemicals are included in every plan. Specialty treatments, such as algaecides or phosphate removers, are quoted before we use them.",
       },
       {
         question: "How quickly can you start?",
@@ -288,7 +288,7 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "What makes you different?",
         answer:
-          "Photo reports every visit, all chemicals included, we maintain and repair — not just clean.",
+          "Photo reports every visit, basic chemicals included, we maintain and repair — not just clean.",
       },
     ],
     testimonials: [
@@ -304,7 +304,7 @@ export const cityContent: Record<string, CityContent> = {
     metaTitle:
       "Pool Cleaning Service in McKinney, TX | Weekly from $179/mo | Hydra Pool Services",
     metaDescription:
-      "McKinney pool service — weekly cleaning, chemical balancing, and equipment maintenance. All chemicals included. Free first 2 weeks for new customers. Serving Craig Ranch, Stonebridge Ranch, Adriatica & all McKinney. Call 214-233-6803.",
+      "McKinney pool service — weekly cleaning, chemical balancing, and equipment maintenance. Basic chemicals included. Free first 2 weeks for new customers. Serving Craig Ranch, Stonebridge Ranch, Adriatica & all McKinney. Call 214-233-6803.",
     headline: "Pool Service in McKinney, TX",
     intro:
       "McKinney is one of the fastest-growing cities in Texas, and with new homes come new pools that need expert care. Hydra Pool Services brings professional pool maintenance to McKinney's master-planned communities including Stonebridge Ranch, Craig Ranch, and beyond. Whether you have a new build or an established pool, our weekly service keeps your water safe, clean, and crystal clear.",
@@ -333,7 +333,7 @@ export const cityContent: Record<string, CityContent> = {
       "McKinney's clay soil is among the most expansive in Collin County. The seasonal swell-and-shrink cycle is pronounced, and pools built on inadequately prepared soil develop deck cracks, coping separation, and shell stress faster than pools in areas with more stable ground. We document and track structural changes at every visit so homeowners see the progression and can act before minor movement becomes major repair.",
     ],
     visitIncludes: [
-      "Every weekly visit covers the complete maintenance checklist — water chemistry testing and adjustment, surface cleaning including brushing and vacuuming, basket emptying, filter pressure monitoring, and a full equipment inspection. All chemicals are included. You never receive a separate bill for chlorine, acid, or stabilizer.",
+      "Every weekly visit covers the complete maintenance checklist — water chemistry testing and adjustment, surface cleaning including brushing and vacuuming, basket emptying, filter pressure monitoring, and a full equipment inspection. Basic chemicals are included. You never receive a separate bill for chlorine, acid, or stabilizer.",
       "We brush the areas where algae hides — behind ladders, under coping lips, around drain covers, and in low-circulation corners. McKinney's hard water promotes calcium-algae combinations on plaster that are harder to remove than standard green algae. Weekly brushing prevents these deposits from forming.",
       "Equipment gets a thorough check every visit. We track pump bearing condition, filter pressure trends, salt cell output, and heater performance week over week. This longitudinal monitoring catches degradation patterns that a monthly or bi-weekly service would miss entirely.",
       "After every visit, you receive a photo report showing what was done and what your pool looks like. If we found anything that needs attention — rising filter pressure, a new deck crack, a pump bearing getting louder — it's documented in the report with our recommendation.",
@@ -362,21 +362,21 @@ export const cityContent: Record<string, CityContent> = {
     ],
     switchReasons: [
       "McKinney homeowners switch to us when they realize their previous service was cleaning without maintaining. Skimming and adding chlorine keeps the water blue this week — but it doesn't catch the pump bearings wearing out, the filter cartridge degrading, or the deck crack widening with each rain cycle. We inspect, monitor, and communicate what we find.",
-      "The second reason is chemical transparency. We include everything. No surprise charges, no seasonal upcharges, no line items for shock or acid. Your monthly rate covers all chemicals your pool needs.",
+      "The second reason is chemical transparency. Basic chemicals are included in your monthly rate. There are no seasonal upcharges and no line items for shock or acid. Specialty treatments, such as algaecides or phosphate removers, are quoted before we use them.",
       "The third reason is repair capability. When equipment fails, we diagnose and fix it. The same technician who's been watching your pump every week is the one who tells you the bearings need replacement — with full context of how the sound has changed over the past month. That context leads to better decisions.",
     ],
     faqs: [
       {
         question: "How much does pool service cost in McKinney?",
         answer:
-          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. All chemicals included.",
+          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. Basic chemicals included.",
         displayAnswer:
-          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. All chemicals included.",
+          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. Basic chemicals included.",
       },
       {
         question: "Do you include chemicals?",
         answer:
-          "Yes, all chemicals in every plan.",
+          "Yes, basic chemicals are included in every plan.",
       },
       {
         question: "How quickly can you start?",
@@ -406,7 +406,7 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "What makes you different?",
         answer:
-          "Weekly equipment monitoring, photo reports every visit, all chemicals included, in-house repairs.",
+          "Weekly equipment monitoring, photo reports every visit, basic chemicals included, in-house repairs.",
       },
     ],
     testimonials: [
@@ -422,7 +422,7 @@ export const cityContent: Record<string, CityContent> = {
     metaTitle:
       "Pool Cleaning Service in Prosper, TX | Weekly from $179/mo | Hydra Pool Services",
     metaDescription:
-      "Prosper pool service — weekly cleaning, chemical balancing, and equipment maintenance. All chemicals included. Free first 2 weeks for new customers. Serving Windsong Ranch, Star Trail, Whitley Place & all Prosper. Call 214-233-6803.",
+      "Prosper pool service — weekly cleaning, chemical balancing, and equipment maintenance. Basic chemicals included. Free first 2 weeks for new customers. Serving Windsong Ranch, Star Trail, Whitley Place & all Prosper. Call 214-233-6803.",
     headline: "Pool Service in Prosper, TX",
     intro:
       "Prosper's master-planned communities feature some of the most beautiful residential pools in North Texas. Hydra Pool Services provides premium pool cleaning and maintenance to Prosper homeowners who want their backyard oasis to stay in perfect condition. From Windsong Ranch to Star Trail, our weekly service ensures your pool water is balanced, your surfaces are clean, and your equipment runs at peak performance.",
@@ -431,7 +431,7 @@ export const cityContent: Record<string, CityContent> = {
     whyChooseBullets: [
       "Specialized in premium residential pools in master-planned communities",
       "Proactive equipment monitoring to prevent breakdowns",
-      "All chemicals included — no hidden charges",
+      "Basic chemicals included in every plan",
       "Digital service reports with photos after every visit",
       "Quick response times from our nearby Frisco headquarters",
     ],
@@ -480,20 +480,20 @@ export const cityContent: Record<string, CityContent> = {
     switchReasons: [
       "Prosper homeowners switch to us when their builder's recommended pool service turns out to be a basic cleaning crew that doesn't understand the automation system, doesn't manage plaster curing chemistry correctly, and can't troubleshoot the technology that came with the pool. We handle all of it — chemistry, cleaning, equipment, and technology.",
       "The second reason is communication. Prosper homeowners with new pools have questions constantly during the first year — Is this haze normal? Why does the pH keep rising? Why is the salt cell showing an error? We answer these questions through our photo reports and direct communication. Your pool service should educate, not just clean.",
-      "The third reason is chemical transparency. New pool owners in Prosper are often shocked by the chemical costs their first service charges on top of the monthly rate. We include all chemicals in every plan — the price you see is the price you pay.",
+      "The third reason is chemical transparency. New pool owners in Prosper are often shocked by the chemical costs their first service charges on top of the monthly rate. We include basic chemicals in every plan. Specialty treatments, such as algaecides or phosphate removers, are quoted before we use them.",
     ],
     faqs: [
       {
         question: "How much does pool service cost in Prosper?",
         answer:
-          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. All chemicals included.",
+          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. Basic chemicals included.",
         displayAnswer:
-          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. All chemicals included.",
+          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. Basic chemicals included.",
       },
       {
         question: "Do you include chemicals?",
         answer:
-          "Yes, all chemicals in every plan.",
+          "Yes, basic chemicals are included in every plan.",
       },
       {
         question: "How quickly can you start?",
@@ -523,7 +523,7 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "What makes you different?",
         answer:
-          "Automation expertise, new pool curing management, photo reports every visit, all chemicals included, in-house repairs.",
+          "Automation expertise, new pool curing management, photo reports every visit, basic chemicals included, in-house repairs.",
       },
     ],
     testimonials: [
@@ -539,7 +539,7 @@ export const cityContent: Record<string, CityContent> = {
     metaTitle:
       "Pool Cleaning Service in The Colony, TX | Weekly from $179/mo | Hydra Pool Services",
     metaDescription:
-      "The Colony pool service — weekly cleaning, chemical balancing, and equipment maintenance. All chemicals included. Free first 2 weeks for new customers. Serving Austin Waters, Stewart Peninsula, The Tribute & all Colony neighborhoods. Call 214-233-6803.",
+      "The Colony pool service — weekly cleaning, chemical balancing, and equipment maintenance. Basic chemicals included. Free first 2 weeks for new customers. Serving Austin Waters, Stewart Peninsula, The Tribute & all Colony neighborhoods. Call 214-233-6803.",
     headline: "Pool Service in The Colony, TX",
     intro:
       "The Colony sits along the shores of Lake Lewisville, and the area's pools benefit from — and are challenged by — the local climate and environment. Hydra Pool Services provides consistent, reliable pool maintenance to The Colony homeowners, handling everything from weekly cleaning and chemical balancing to equipment inspections and repairs. Our goal is simple: keep your pool crystal clear so you can enjoy it without the hassle.",
@@ -548,7 +548,7 @@ export const cityContent: Record<string, CityContent> = {
     whyChooseBullets: [
       "Reliable weekly service — we show up rain or shine",
       "Proactive equipment checks to catch problems early",
-      "Transparent pricing with no hidden fees",
+      "Transparent monthly pricing",
       "Experienced with both residential and HOA pools",
       "Serving communities near Lake Lewisville",
     ],
@@ -567,7 +567,7 @@ export const cityContent: Record<string, CityContent> = {
     ],
     visitIncludes: [
       "Every weekly visit covers the full maintenance checklist — chemistry testing, surface cleaning, filter monitoring, and equipment inspection. For Colony pools, we add specific attention to metal corrosion points and black algae screening that inland pools don't typically need.",
-      "We test free chlorine, pH, alkalinity, and cyanuric acid at every visit and adjust on the spot. All chemicals are included in your monthly rate. Colony pools near the lake often need slightly different chemical approaches than inland pools — higher sanitizer maintenance to counteract the lake-environment biological load, and more attention to metal surfaces.",
+      "We test free chlorine, pH, alkalinity, and cyanuric acid at every visit and adjust on the spot. Basic chemicals are included in your monthly rate. Colony pools near the lake often need slightly different chemical approaches than inland pools — higher sanitizer maintenance to counteract the lake-environment biological load, and more attention to metal surfaces.",
       "Surface cleaning includes brushing every wall and floor surface — critical in The Colony where black algae establishes in shaded, low-circulation areas first. Weekly brushing disrupts nascent black algae colonies before they can build the protective cap that makes them resistant to chlorine.",
       "Equipment inspection is especially important on Colony pools where humidity accelerates corrosion. We check electrical connections for oxidation, bonding wires for green corrosion, pump housing bolts for rust, and union fittings for mineral buildup. After every visit, you receive a photo report documenting the pool condition and any observations.",
     ],
@@ -596,20 +596,20 @@ export const cityContent: Record<string, CityContent> = {
     switchReasons: [
       "Colony homeowners switch to us when their previous service doesn't understand the lake-proximity challenges. Standard pool maintenance works fine 10 miles inland — but Colony pools need adjusted corrosion monitoring, black algae awareness, and humidity-adapted equipment maintenance that generic services don't provide.",
       "The second reason is communication. We send photo reports after every visit showing pool condition and any equipment observations. Colony homeowners who've dealt with surprise equipment failures appreciate knowing that someone is actively monitoring their system.",
-      "The third reason is the usual — chemical transparency and repair capability. All chemicals included, no surprise charges. When equipment fails, we handle the repair in-house with full context of the pool's history and condition.",
+      "The third reason is the usual — chemical transparency and repair capability. Basic chemicals included, specialty treatments quoted first. When equipment fails, we handle the repair in-house with full context of the pool's history and condition.",
     ],
     faqs: [
       {
         question: "How much does pool service cost in The Colony?",
         answer:
-          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. All chemicals included.",
+          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. Basic chemicals included.",
         displayAnswer:
-          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. All chemicals included.",
+          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. Basic chemicals included.",
       },
       {
         question: "Do you include chemicals?",
         answer:
-          "Yes, all chemicals in every plan.",
+          "Yes, basic chemicals are included in every plan.",
       },
       {
         question: "How quickly can you start?",
@@ -639,7 +639,7 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "What makes you different?",
         answer:
-          "Lake-proximity expertise, black algae treatment capability, corrosion monitoring, photo reports every visit, all chemicals included, in-house repairs.",
+          "Lake-proximity expertise, black algae treatment capability, corrosion monitoring, photo reports every visit, basic chemicals included, in-house repairs.",
       },
     ],
     testimonials: [
@@ -655,7 +655,7 @@ export const cityContent: Record<string, CityContent> = {
     metaTitle:
       "Pool Cleaning Service in Allen, TX | Weekly from $179/mo | Hydra Pool Services",
     metaDescription:
-      "Allen pool service — weekly cleaning, chemical balancing, and equipment maintenance. All chemicals included. Free first 2 weeks for new customers. Serving Twin Creeks, Montgomery Farm, Watters Creek & all Allen. Call 214-233-6803.",
+      "Allen pool service — weekly cleaning, chemical balancing, and equipment maintenance. Basic chemicals included. Free first 2 weeks for new customers. Serving Twin Creeks, Montgomery Farm, Watters Creek & all Allen. Call 214-233-6803.",
     headline: "Pool Service in Allen, TX",
     intro:
       "Allen is home to established neighborhoods with beautiful pools that deserve expert care. Hydra Pool Services provides weekly pool cleaning and maintenance to Allen homeowners, from Twin Creeks to Montgomery Farm and beyond. Our technicians keep your water chemistry balanced, your pool surfaces clean, and your equipment running smoothly — so your pool is always ready for family and friends.",
@@ -664,7 +664,7 @@ export const cityContent: Record<string, CityContent> = {
     whyChooseBullets: [
       "Consistent weekly service you can count on",
       "Familiar with pool systems common in Allen neighborhoods",
-      "Chemicals included in every service plan",
+      "Basic chemicals included in every service plan",
       "Equipment inspections to extend the life of your pool",
       "Flexible scheduling and no long-term contracts",
     ],
@@ -683,7 +683,7 @@ export const cityContent: Record<string, CityContent> = {
       "Allen's proximity to major highways (US-75 and SH-121) means some neighborhoods experience elevated dust and particulate matter that settles on pool surfaces. This fine particulate isn't visible individually but creates a hazy appearance in the water over time. Regular brushing and proper filtration eliminate the effect, but pools that are serviced bi-weekly instead of weekly show the difference.",
     ],
     visitIncludes: [
-      "Every weekly visit covers complete maintenance — chemistry testing, surface cleaning, filter monitoring, and equipment inspection. We test free chlorine, pH, alkalinity, and stabilizer at every visit and adjust as needed. All chemicals are included. No separate charges, no surprise bills.",
+      "Every weekly visit covers complete maintenance — chemistry testing, surface cleaning, filter monitoring, and equipment inspection. We test free chlorine, pH, alkalinity, and stabilizer at every visit and adjust as needed. Basic chemicals are included. Specialty treatments, such as algaecides or phosphate removers, are quoted before we use them.",
       "Surface cleaning means every surface — not just the visible ones. We brush behind ladders, around light niches, under skimmer lips, and along the main drain where debris settles and algae establishes in low-flow zones. We vacuum settled material so the floor is clean, not just the surface.",
       "We track your filter pressure from week to week. A gradual pressure increase means the filter is loading and approaching cleaning time. A sudden spike means something changed — a broken cartridge pleat, a collapsed lateral, or a debris event that overwhelmed the filter. Both patterns require different responses, and both are only visible with weekly tracking.",
       "Every visit ends with a digital photo report sent to your phone. You see the pool condition, what was done, and any observations about equipment or water quality. If something needs attention, it's in the report with our recommendation and estimated cost.",
@@ -711,7 +711,7 @@ export const cityContent: Record<string, CityContent> = {
       },
     ],
     switchReasons: [
-      "Allen homeowners switch to us for the same reasons we hear across North DFW — their previous service didn't communicate, charged extra for chemicals, or couldn't handle repairs. We address all three: photo reports every visit, all chemicals included, and in-house repair capability.",
+      "Allen homeowners switch to us for the same reasons we hear across North DFW — their previous service didn't communicate, charged extra for basic chemicals, or couldn't handle repairs. We address all three: photo reports every visit, basic chemicals included, and in-house repair capability.",
       "The specific Allen pattern we see is equipment neglect. With so many Allen pools in the 8–15 year age range, equipment failures are common. Previous services that only cleaned — without inspecting and monitoring equipment — let problems develop until the pump seized, the heater failed, or the salt cell stopped producing. We catch these issues weeks or months before they become emergencies.",
       "The third reason is expertise with salt systems. Allen has a high percentage of saltwater pools, and salt system maintenance requires specific knowledge — cell cleaning frequency based on local water hardness, output adjustment by season, error code diagnosis, and knowing when a cell is past cleaning and needs replacement. We handle all of it.",
     ],
@@ -719,14 +719,14 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "How much does pool service cost in Allen?",
         answer:
-          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. All chemicals included.",
+          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. Basic chemicals included.",
         displayAnswer:
-          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. All chemicals included.",
+          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. Basic chemicals included.",
       },
       {
         question: "Do you include chemicals?",
         answer:
-          "Yes, all chemicals in every plan.",
+          "Yes, basic chemicals are included in every plan.",
       },
       {
         question: "How quickly can you start?",
@@ -756,7 +756,7 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "What makes you different?",
         answer:
-          "Equipment monitoring every visit, photo reports, all chemicals included, salt system expertise, in-house repairs.",
+          "Equipment monitoring every visit, photo reports, basic chemicals included, salt system expertise, in-house repairs.",
       },
     ],
     testimonials: [
@@ -772,7 +772,7 @@ export const cityContent: Record<string, CityContent> = {
     metaTitle:
       "Pool Cleaning Service in Parker, TX | Weekly from $179/mo | Hydra Pool Services",
     metaDescription:
-      "Parker's local pool service — weekly cleaning, chemical balancing, and equipment maintenance for well water and municipal water pools. All chemicals included. Free first 2 weeks for new customers. Call 214-233-6803.",
+      "Parker's local pool service — weekly cleaning, chemical balancing, and equipment maintenance for well water and municipal water pools. Basic chemicals included. Free first 2 weeks for new customers. Call 214-233-6803.",
     headline: "Pool Service in Parker, TX",
     intro:
       "Parker's larger lots, well water systems, and rural-adjacent properties create pool maintenance challenges you won't find in the surrounding suburbs. Hard well water with elevated calcium and iron, deer browsing your landscaping, and equipment pads exposed to open-field wind require a pool service that understands the specifics — not a company running the same playbook they use in Plano or McKinney.",
@@ -780,7 +780,7 @@ export const cityContent: Record<string, CityContent> = {
       "Parker homeowners choose Hydra because we understand well water chemistry, rural property challenges, and the equipment demands that come with larger pool installations. We don't treat your pool like a suburban cookie-cutter — we calibrate our service to your specific water source and property conditions.",
     whyChooseBullets: [
       "Well water chemistry expertise — calcium, iron, and metal management",
-      "All chemicals included, including metal sequestrant for well water",
+      "Basic chemicals included, plus metal sequestrant for well water",
       "Digital photo reports after every visit",
       "In-house equipment repair — no outside contractors",
       "Serving all Parker properties regardless of lot size or location",
@@ -799,7 +799,7 @@ export const cityContent: Record<string, CityContent> = {
       "Deer are a reality on Parker properties without solid perimeter fencing. They browse landscaping, leave droppings near the pool area, and introduce organic material that affects water chemistry. We factor this into our maintenance approach and can recommend deer-resistant pool landscaping that reduces the impact on your pool.",
     ],
     visitIncludes: [
-      "Every weekly visit follows the same comprehensive routine. We test free chlorine, pH, alkalinity, and cyanuric acid — and for Parker well water pools, we also monitor calcium hardness and iron levels monthly. All chemicals are included in your monthly rate, including the metal sequestrant that well water pools need before every shock treatment.",
+      "Every weekly visit follows the same comprehensive routine. We test free chlorine, pH, alkalinity, and cyanuric acid — and for Parker well water pools, we also monitor calcium hardness and iron levels monthly. Basic chemicals are included in your monthly rate, along with the metal sequestrant that well water pools need before every shock treatment.",
       "We clean every surface — full skim, wall and floor brushing, vacuuming settled debris. Parker pools with heavy tree coverage or wind exposure accumulate debris faster, so we adjust our cleaning intensity based on conditions rather than running a fixed checklist.",
       "Equipment inspection happens every visit. We listen to the pump, check filter pressure, inspect the salt cell for scaling, and verify the heater is operating correctly. Parker's well water scales equipment faster than municipal water, so we clean salt cells quarterly instead of the typical twice-yearly schedule.",
       "After every visit, you receive a digital service report with photos. You see what was done, what was found, and the current condition of your pool — every week.",
@@ -835,9 +835,9 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "How much does pool service cost in Parker?",
         answer:
-          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. All chemicals included.",
+          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. Basic chemicals included.",
         displayAnswer:
-          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. All chemicals included.",
+          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. Basic chemicals included.",
       },
       {
         question: "Do you service well water pools?",
@@ -872,7 +872,7 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "What makes you different?",
         answer:
-          "We understand well water chemistry, which most DFW pool services don't. Photo reports every visit. All chemicals included. In-house repairs.",
+          "We understand well water chemistry, which most DFW pool services don't. Photo reports every visit. Basic chemicals included. In-house repairs.",
       },
     ],
     testimonials: [
@@ -888,7 +888,7 @@ export const cityContent: Record<string, CityContent> = {
     metaTitle:
       "Pool Cleaning Service in Murphy, TX | Weekly from $179/mo | Hydra Pool Services",
     metaDescription:
-      "Murphy pool service — weekly cleaning, chemical balancing, and equipment maintenance. All chemicals included. Free first 2 weeks for new customers. Serving Maxwell Creek, Mustang Park & all Murphy. Call 214-233-6803.",
+      "Murphy pool service — weekly cleaning, chemical balancing, and equipment maintenance. Basic chemicals included. Free first 2 weeks for new customers. Serving Maxwell Creek, Mustang Park & all Murphy. Call 214-233-6803.",
     headline: "Pool Service in Murphy, TX",
     intro:
       "Murphy may be one of the smaller cities in Collin County, but its pools deserve the same professional care as any neighborhood in DFW. Hydra Pool Services provides reliable weekly pool maintenance to Murphy homeowners, keeping your water crystal clear, your chemicals perfectly balanced, and your equipment in top condition. We treat every pool like our own.",
@@ -915,7 +915,7 @@ export const cityContent: Record<string, CityContent> = {
       "Murphy's location between Allen and Wylie means it draws from the same NTMWD water supply, but mineral content can vary slightly by neighborhood based on distribution system routing. We test each pool's water individually rather than assuming uniform chemistry across the city.",
     ],
     visitIncludes: [
-      "Every weekly visit covers the full maintenance routine — chemistry testing, surface cleaning, filter monitoring, and equipment inspection. We measure free chlorine, pH, alkalinity, and cyanuric acid and make adjustments on the spot. All chemicals are included in your monthly rate — no separate invoices for shock, acid, or specialty chemicals.",
+      "Every weekly visit covers the full maintenance routine — chemistry testing, surface cleaning, filter monitoring, and equipment inspection. We measure free chlorine, pH, alkalinity, and cyanuric acid and make adjustments on the spot. Basic chemicals are included in your monthly rate — no separate invoices for shock or acid. Specialty treatments, such as algaecides or phosphate removers, are quoted before we use them.",
       "Surface cleaning is thorough, not cosmetic. We skim the surface, brush every wall and floor surface including behind ladders and under coping lips, and vacuum settled debris. Murphy pools with heavy tree exposure get extra attention during fall when leaf loads can overwhelm a skimmer basket between visits.",
       "Equipment inspection happens at every visit. We track pump performance, filter pressure trends, salt cell output, and heater condition from week to week. Murphy's family-heavy pool usage puts more hours on equipment than a lightly-used pool — bearings wear faster, filters load quicker, and salt cells work harder. Weekly monitoring catches degradation before it becomes failure.",
       "After every visit, you receive a digital service report with photos. You know exactly what was done, what was found, and what your pool looks like — without having to be home during the visit.",
@@ -945,20 +945,20 @@ export const cityContent: Record<string, CityContent> = {
     switchReasons: [
       "Murphy homeowners switch to us when they realize their pool needs maintenance, not just cleaning. Skimming leaves and adding chlorine keeps the surface clean — but it doesn't monitor the filter pressure trend that indicates a failing cartridge, or the pump sound that signals bearing wear, or the salt cell output that's declining month over month. We track all of this.",
       "The second reason is reliability. Murphy is a tight-knit community where word travels fast. When a pool service skips visits or shows up inconsistently, neighbors notice. We show up on the same day every week with a photo report to prove it.",
-      "The third reason is chemical transparency. We include all chemicals in every plan. The monthly rate you see is the rate you pay — no add-ons for shock, acid, algaecide, or seasonal treatments.",
+      "The third reason is chemical transparency. We include basic chemicals in every plan — no add-ons for shock or acid. Specialty treatments, such as algaecides or phosphate removers, are quoted before we use them.",
     ],
     faqs: [
       {
         question: "How much does pool service cost in Murphy?",
         answer:
-          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. All chemicals included.",
+          "Weekly starts at $179/mo, bi-weekly from $139/mo, Premium $299/mo. Basic chemicals included.",
         displayAnswer:
-          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. All chemicals included.",
+          "Weekly starts at $179/mo + tax, bi-weekly from $139/mo + tax, Premium $299/mo + tax. Basic chemicals included.",
       },
       {
         question: "Do you include chemicals?",
         answer:
-          "Yes, all chemicals in every plan.",
+          "Yes, basic chemicals are included in every plan.",
       },
       {
         question: "How quickly can you start?",
@@ -988,7 +988,7 @@ export const cityContent: Record<string, CityContent> = {
       {
         question: "What makes you different?",
         answer:
-          "Weekly equipment monitoring, photo reports, all chemicals included, in-house repairs.",
+          "Weekly equipment monitoring, photo reports, basic chemicals included, in-house repairs.",
       },
     ],
     testimonials: [

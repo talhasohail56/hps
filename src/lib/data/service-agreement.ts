@@ -6,7 +6,7 @@
  * Bump this whenever the agreement wording changes. It is recorded with
  * every acceptance so we can always tell which text a customer agreed to.
  */
-export const AGREEMENT_VERSION = "v2-2026-10-06";
+export const AGREEMENT_VERSION = "v3-2026-12-29";
 
 /**
  * The legally reviewed Service Agreement, verbatim. Do not reword, reflow,
@@ -49,12 +49,16 @@ Terms and Conditions:
 
 9. Additional Clean-Up Charges: In the event the pool is unusually dirty at the time service is started or receives excessive debris and/or dirt load due to homeowner/resident, landscaping, or poor drainage, there will be additional charges which will vary depending on the severity of debris.
 
-10. Repairs: All major repairs will be communicated and approved by the customer prior to service. Any repairs over $300 require a 50% deposit before work can begin. Any repairs under $50 will be done as a matter of routine maintenance.
+10. Repairs: All major repairs will be communicated and approved by the customer prior to service. Any repairs over $300 require a 50% deposit before work can begin. Repairs under $50 may be completed without prior approval and will be billed to you.
 
 11. Filtration System Maintenance: Filters need to be kept in good operating condition. DE and cartridge filters should be cleaned at least every 6 months.
 
 12. Liability: Under the terms of this agreement, Hydra Pool Services will not be held responsible for any staining of plaster. Since plaster is composed of natural materials, a certain amount of shading, staining, and color variation is to be expected. Different forms of staining occur in all pools and with proper chemistry can be held to a minimum.
 
 HYDRA POOL SERVICES LLC, its employees and/or independent contractors, agrees to provide swimming pool maintenance in a responsible manner. To the fullest extent permitted by law, the customer shall indemnify and hold harmless HYDRA POOL SERVICES LLC, its owners, employees, and/or independent contractors, and agents of any of them from and against claims, damages, losses and expenses, including but not limited to attorney's fees, arising out of or resulting from performance of the Subcontractor's Work under this Agreement, provided that any such claim, damage, loss or expense is attributable to bodily injury, sickness, disease or death, or to injury to or destruction of tangible property (other than the Work itself), but only to the extent caused by the negligent acts or omissions of the Subcontractor, anyone directly or indirectly employed by them or anyone for whose acts they may be liable, regardless of whether or not such claim, damage, loss or expense is caused in part by a party indemnified hereunder. Such obligation shall not be construed to negate, abridge, or otherwise reduce other rights or obligations of indemnity which would otherwise exist as to a party or person described in this Section.
+
+13. Our Right to Decline, Pause or End Service: Hydra Pool Services may decline, pause or end service at any time, including when: (a) the pool does not have a working automatic pool cleaner, pump, filter or other equipment needed to maintain it; (b) needed repairs are declined or delayed; (c) we do not have a technician available for your area; (d) the pool or property is unsafe or cannot be accessed; (e) payment is past due; or (f) our staff are treated abusively or threatened. We will notify you by text, email or phone, with advance notice when reasonably possible. If we end service partway through a billed month, we will refund the unused portion of that month as described in Term 7.
+
+14. Additional Charges: Your monthly rate covers only the services included in your plan. The following are charged separately: service calls outside your regular visit; filter cleans not included in your plan; repairs, parts and equipment; specialty chemicals; extra clean-up; winterization; and any other one-time service you request. We will tell you the price before doing the work, except for repairs under $50 as described in Term 10. If you prefer not to pay for a separate service call, non-urgent issues can wait until your regular visit. If your pool regularly collects heavy debris and does not have a working automatic cleaner, we may ask you to purchase a robotic or other automatic pool cleaner. If you choose not to, extra clean-up charges may apply, or we may end service under Term 13. Applicable sales tax is added where required. You authorize us to charge these amounts to your card on file.
 
 Acceptance: By checking "I agree" and saving your payment method, you confirm that the quoted prices and specifications are satisfactory and are hereby accepted, and you authorize Hydra Pool Services to perform the work and to charge your card on file according to the terms outlined in this agreement. ALL PRICES ARE SUBJECT TO CHANGE.`;

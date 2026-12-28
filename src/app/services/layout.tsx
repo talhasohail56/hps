@@ -17,14 +17,14 @@ const WEEKLY_FROM = planEntryPrice("weekly");
 export const metadata: Metadata = {
   title: "Pool Services — Weekly Cleaning, Repairs & More",
   description:
-    `Pool cleaning, maintenance, repairs, winterization & more in Frisco, TX. Residential & commercial pool care from $${ENTRY_PRICE}/mo. All chemicals included. Free first 2 weeks for new customers. Call (214) 233-6803.`,
+    `Pool cleaning, maintenance, repairs, winterization & more in Frisco, TX. Residential & commercial pool care from $${ENTRY_PRICE}/mo. Basic chemicals included. Free first 2 weeks for new customers. Call (214) 233-6803.`,
   alternates: {
     canonical: `${siteConfig.url}/services`,
   },
   openGraph: {
     title: "Pool Services — Weekly Cleaning, Repairs & More | Hydra Pool Services",
     description:
-      `Weekly cleaning from $${WEEKLY_FROM}/mo, all chemicals included. Plus repairs, filter service, winterization, and salt cell maintenance. Serving Frisco, Plano, McKinney, Allen & North DFW.`,
+      `Weekly cleaning from $${WEEKLY_FROM}/mo, basic chemicals included. Plus repairs, filter service, winterization, and salt cell maintenance. Serving Frisco, Plano, McKinney, Allen & North DFW.`,
     url: `${siteConfig.url}/services`,
     images: [{ url: siteConfig.ogImage, width: 1200, height: 630, alt: siteConfig.ogImageAlt }],
   },
