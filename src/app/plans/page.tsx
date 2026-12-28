@@ -55,8 +55,8 @@ export default function PlansPage() {
             </FadeIn>
             <FadeIn delay={100}>
               <p className="mt-5 text-lg leading-relaxed text-slate-light sm:text-xl">
-                Straightforward pricing with everything included. No hidden fees,
-                no surprises.
+                Straightforward monthly pricing. What each plan includes is
+                listed below.
               </p>
             </FadeIn>
           </div>

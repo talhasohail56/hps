@@ -155,7 +155,7 @@ const residentialPoolMaintenance: Service = {
     {
       heading: "What Sets Hydra Apart From Other Pool Service Companies",
       bullets: [
-        "Chemicals Included — No hidden charges for chlorine, salt, or balancing products",
+        "Basic Chemicals Included — No hidden charges for chlorine, salt, or balancing products",
         "On-Time Every Week — You can trust us to show up, no excuses",
         "Local Reputation — We are proud of our 5-star reviews across Google, Nextdoor, and Yelp",
         "Full Service Options — From pool remodels to weekly cleaning, Hydra handles everything",
@@ -167,7 +167,7 @@ const residentialPoolMaintenance: Service = {
     {
       question: "What is included in your residential pool maintenance?",
       answer:
-        "Every weekly visit includes brushing, vacuuming, skimming, full chemical testing and balancing, filter checks, and equipment inspection. All chemicals are included — you never have to buy or add anything yourself.",
+        "Every weekly visit includes brushing, vacuuming, skimming, full chemical testing and balancing, filter checks, and equipment inspection. Basic chemicals are included — you never have to buy or add them yourself.",
     },
     {
       question: "Do you offer one-time pool cleaning?",
@@ -298,7 +298,7 @@ const commercialPoolMaintenance: Service = {
       bullets: [
         "Friendly and Experienced Technicians who care about your property",
         "America's #1 Swimming Pool Service Company recognition",
-        "Transparent pricing with chemicals included in most plans",
+        "Transparent pricing with basic chemicals included in most plans",
         "5-star ratings on Google, Yelp, and Nextdoor from North DFW homeowners and businesses",
       ],
     },
@@ -418,7 +418,7 @@ const poolRepairServices: Service = {
       body: "Businesses and homeowners alike rely on Hydra Pool Services in Frisco, Plano, McKinney, Allen, Murphy, Prosper, Parker, and The Colony, TX for pool repairs, pool cleaning, and weekly service. Our reputation is built on delivering crystal-clear water and honest communication.",
       bullets: [
         "Professional Pool Care that protects your investment",
-        "Clear pricing with no surprise chemical charges",
+        "Clear pricing, with specialty chemicals quoted before we use them",
         "Service logs for every visit",
         "5-star reviews across North DFW",
       ],

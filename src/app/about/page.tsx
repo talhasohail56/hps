@@ -42,13 +42,13 @@ const standards = [
   {
     title: "Quality Chemicals",
     description:
-      "Professional-grade chemicals included in every plan. You never buy your own.",
+      "Professional-grade basic chemicals included in every plan. You never buy your own.",
     icon: Droplets,
   },
   {
     title: "Transparent Billing",
     description:
-      "Simple monthly billing, no hidden fees, no long-term contracts.",
+      "Simple monthly billing with no long-term contracts.",
     icon: CheckCircle,
   },
   {
@@ -139,7 +139,7 @@ export default function AboutPage() {
                 <p className="mt-6 text-base leading-relaxed text-slate sm:text-lg">
                   {siteConfig.name} was built on a simple idea: pool owners in
                   Frisco deserve reliable, professional service with clear
-                  communication and no surprises.
+                  communication.
                 </p>
               </FadeIn>
 

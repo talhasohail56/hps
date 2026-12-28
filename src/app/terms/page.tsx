@@ -33,7 +33,7 @@ export default function TermsOfServicePage() {
           Terms of Service
         </h1>
         <p className="mt-2 text-sm text-slate-light">
-          Last updated: March 28, 2026
+          Last updated: December 29, 2026
         </p>
 
         <div className="mt-10 space-y-8 text-sm leading-relaxed text-slate">
@@ -145,7 +145,7 @@ export default function TermsOfServicePage() {
                 pricing with 30 days written notice.
               </li>
               <li>
-                All chemicals needed for standard service are included in plan
+                Basic chemicals needed for standard service are included in plan
                 pricing.
               </li>
               <li>
@@ -197,6 +197,19 @@ export default function TermsOfServicePage() {
                 non-refundable once the work has been performed.
               </li>
             </ul>
+            <p className="mt-3">
+              Our Right to Decline, Pause or End Service: Hydra Pool Services
+              may decline, pause or end service at any time, including when: (a)
+              the pool does not have a working automatic pool cleaner, pump,
+              filter or other equipment needed to maintain it; (b) needed
+              repairs are declined or delayed; (c) we do not have a technician
+              available for your area; (d) the pool or property is unsafe or
+              cannot be accessed; (e) payment is past due; or (f) our staff are
+              treated abusively or threatened. We will notify you by text, email
+              or phone, with advance notice when reasonably possible. If we end
+              service partway through a billed month, we will refund the unused
+              portion of that month as described in this section.
+            </p>
           </section>
 
           {/* ── Customer Responsibilities ── */}

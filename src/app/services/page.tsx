@@ -69,7 +69,7 @@ const serviceSchemaJsonLd = {
     {
       "@type": "Service",
       name: "Pool Cleaning",
-      description: "Weekly and bi-weekly residential pool cleaning with all chemicals included.",
+      description: "Weekly and bi-weekly residential pool cleaning with basic chemicals included.",
       provider: { "@type": "LocalBusiness", name: "Hydra Pool Services" },
       areaServed,
       priceRange: "$$",

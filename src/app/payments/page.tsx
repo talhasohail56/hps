@@ -107,7 +107,7 @@ const howItWorks = [
 ];
 
 const trustPoints = [
-  "No hidden fees or surprise charges",
+  "Clear monthly pricing",
   "Cancel anytime — no contracts",
   "Charges only for approved services",
   "Instant email receipts for every transaction",
@@ -271,7 +271,7 @@ export default function PaymentsPage() {
               className="mt-5 text-lg leading-relaxed text-slate-light sm:text-xl"
             >
               Save your payment method securely so we can bill for approved
-              services. No surprises, no hassle — just seamless pool care.
+              services. No hassle — just seamless pool care.
             </motion.p>
 
             <motion.div variants={fadeUp} className="mt-8">
