@@ -137,6 +137,12 @@ const nextConfig: NextConfig = {
         destination: "/services/pool-winterization",
         statusCode: 301 as const,
       },
+      // Removed post; its topic is covered by the acid wash post.
+      {
+        source: "/blogs/calcium-silicate-acid-vs-bead-blasting-frisco-tx",
+        destination: "/blogs/acid-wash-when-pool-needs-it-frisco-tx",
+        statusCode: 301 as const,
+      },
       // Retired seasonal offer page.
       {
         source: "/holiday-special",
