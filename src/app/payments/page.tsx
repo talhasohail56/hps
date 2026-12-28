@@ -102,14 +102,14 @@ const howItWorks = [
     step: "3",
     title: "You're All Set",
     description:
-      "Your card is securely saved on file. We'll only charge for services you've approved.",
+      "Your card is securely saved on file. We'll only charge as described in your Service Agreement.",
   },
 ];
 
 const trustPoints = [
   "Clear monthly pricing",
   "Cancel anytime — no contracts",
-  "Charges only for approved services",
+  "Charges only as described in your Service Agreement",
   "Instant email receipts for every transaction",
   "Secure card storage via Stripe vault",
   "24/7 account access through Stripe",
@@ -270,8 +270,8 @@ export default function PaymentsPage() {
               variants={fadeUp}
               className="mt-5 text-lg leading-relaxed text-slate-light sm:text-xl"
             >
-              Save your payment method securely so we can bill for approved
-              services. No hassle — just seamless pool care.
+              Save your payment method securely so we can bill for your
+              service. No hassle — just seamless pool care.
             </motion.p>
 
             <motion.div variants={fadeUp} className="mt-8">
@@ -543,8 +543,7 @@ export default function PaymentsPage() {
               Ready to Get Started?
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-slate-light">
-              Save your card securely in under 2 minutes. No charges until
-              you&apos;ve approved a service.
+              Save your card securely in under 2 minutes.
             </p>
 
             <div className="mt-8">

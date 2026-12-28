@@ -53,8 +53,8 @@ export default async function PaymentSuccessPage({
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-slate-light">
           Your payment method is securely on file. You&apos;ll only be charged
-          for services you approve. We&apos;ll send a receipt for every
-          transaction.
+          as described in your Service Agreement. We&apos;ll send a receipt for
+          every transaction.
         </p>
         <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
           <Link
