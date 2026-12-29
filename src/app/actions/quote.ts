@@ -12,7 +12,7 @@ import nodemailer from "nodemailer";
 const quoteSchema = z.object({
   photo: z.string().optional(),
   poolSize: z.enum(["0-10k", "10k-20k", "20k+"]),
-  schedule: z.enum(["weekly", "chemical", "premium"]),
+  schedule: z.enum(["weekly", "biweekly", "chemical", "premium"]),
   monthlyPrice: z.number().positive(),
   name: z.string().min(1, "Name is required"),
   email: z.string().email("Invalid email"),
@@ -94,7 +94,7 @@ const POOL_LABELS: Record<string, string> = {
 function scheduleLabel(s: string): string {
   if (s === "premium") return "Premium Care";
   if (s === "chemical") return "Chemical Only";
-  if (s === "biweekly") return "Bi-weekly"; // legacy records
+  if (s === "biweekly") return "Bi-weekly";
   return "Weekly";
 }
 
