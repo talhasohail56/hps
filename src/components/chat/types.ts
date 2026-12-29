@@ -18,7 +18,7 @@ export type Step =
   | "inquiryResult";
 
 export type PoolSize = PoolSizeTier;
-export type Schedule = "weekly" | "chemical" | "premium";
+export type Schedule = "weekly" | "biweekly" | "chemical" | "premium";
 
 export interface ContactDetails {
   name: string;

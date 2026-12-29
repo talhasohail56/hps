@@ -16,6 +16,11 @@ const OPTIONS: { value: Schedule; label: string; description: string }[] = [
       "From $119/mo + tax — chemicals, testing & balancing included",
   },
   {
+    value: "biweekly",
+    label: "Bi-weekly",
+    description: "Essential pool care every two weeks",
+  },
+  {
     value: "weekly",
     label: "Weekly",
     description: "Best for year-round sparkling results",

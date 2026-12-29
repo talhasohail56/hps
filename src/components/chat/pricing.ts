@@ -21,6 +21,7 @@ export const POOL_SIZES: PoolSize[] = [...POOL_SIZE_TIERS];
 
 export const SCHEDULE_LABELS: Record<Schedule, string> = {
   chemical: "Chemical Only",
+  biweekly: "Bi-weekly",
   weekly: "Weekly",
   premium: "Premium Care",
 };
@@ -31,6 +32,7 @@ export const SCHEDULE_LABELS: Record<Schedule, string> = {
 
 const PRICES: Record<Schedule, Record<PoolSize, number>> = {
   chemical: TIERED_PLAN_PRICES.chemical,
+  biweekly: TIERED_PLAN_PRICES.biweekly,
   weekly: TIERED_PLAN_PRICES.weekly,
   premium: {
     // Flat rate — Premium Care is not tiered by pool size.
