@@ -53,7 +53,7 @@ export async function generateMetadata({
       siteName: siteConfig.name,
       publishedTime: post.publishedAt || undefined,
       modifiedTime: post.updatedAt,
-      authors: ["John Smith"],
+      authors: [siteConfig.name],
       images: post.coverImage
         ? [{ url: post.coverImage }]
         : [
@@ -103,8 +103,9 @@ export default async function BlogPostPage({
     headline: post.title,
     description: post.excerpt,
     author: {
-      "@type": "Person",
-      name: "John Smith",
+      "@type": "Organization",
+      name: siteConfig.name,
+      url: `${siteConfig.url}/about`,
     },
     publisher: {
       "@type": "Organization",
@@ -201,7 +202,7 @@ export default async function BlogPostPage({
             <div className="mt-6 flex flex-wrap items-center gap-4 text-sm text-slate-light">
               <span className="flex items-center gap-1.5">
                 <User className="h-3.5 w-3.5" />
-                John Smith, CPO-Certified Pool Technician
+                Hydra Pool Services
               </span>
               <span className="flex items-center gap-1.5">
                 <Calendar className="h-3.5 w-3.5" />
@@ -246,7 +247,7 @@ export default async function BlogPostPage({
             </div>
             <div>
               <p className="text-sm font-semibold text-navy">
-                John Smith, CPO-Certified Pool Technician
+                Hydra Pool Services
               </p>
               <p className="mt-1 text-sm leading-relaxed text-slate-light">
                 Servicing pools across Frisco, Plano, McKinney &amp; North DFW.
